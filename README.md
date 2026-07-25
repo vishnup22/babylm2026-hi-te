@@ -54,5 +54,4 @@ reflect the data, not implementation differences.
 - `src/evaluation/` — every evaluation script used to produce `results/evaluation.md`: perplexity, BLiMP,
   M-BLiMP, SIB-200, MuBench, tokenizer density, and the bilingual evaluation harness.
 
-Scope is intentionally limited to data preparation, tokenization, training, and evaluation. HF
-checkpoint-conversion/upload tooling is not included.
+

@@ -1,0 +1,14 @@
+architecture: gptbert
+trainer: accelerate  # shared trainer
+variant: monolingual
+language: hindi
+dataset: translated-babylm-hindi  # local path
+model_config: ../models/gptbert-mono-base.json
+tokenizer_vocab_size: 16384
+name_template: "hindi-gptbert-base-seed{SEED}"
+seeds: [1, 2]
+n_gpus: 4
+hybrid_denominator: N_GPUS
+hybrid_numerator: N_GPUS - 1
+hf_output_repo: pulipakav-1/hindi-gptbert_babylm2026
+hf_output_repo_seed1: pulipakav-1/hindi-gptbert-base-seed1

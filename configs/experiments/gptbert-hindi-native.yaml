@@ -1,0 +1,14 @@
+architecture: gptbert
+trainer: ddp  # original trainer
+variant: monolingual-native
+language: hindi
+data_source: non-translated CC-100 Hindi (not IndicTrans2-translated BabyLM data)
+dataset_hf_repo: pulipakav-1/hi-te
+dataset_file: hindi.txt
+model_config: ../models/gptbert-native-base.json
+tokenizer_vocab_size: 16384  # trained fresh
+name: "hindi_native-gptbert-base-seed 1"  # the space before the seed number is load-bearing, matches convert_gptbert_to_hf.py's checkpoint filename pattern
+seeds: [1]  # single-seed
+n_gpus: 4
+no_validation: true  # valid_fraction 0
+hf_output_repo: pulipakav-1/hindi-native-gptbert-base-seed1  # live/renamed to pulipakav-1/NT-gptbert-hindi

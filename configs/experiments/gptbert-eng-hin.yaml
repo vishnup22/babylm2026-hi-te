@@ -1,0 +1,13 @@
+architecture: gptbert
+trainer: accelerate  # shared trainer
+variant: bilingual
+languages: [english, hindi]
+preprocess: ../../src/models/gptbert/preprocess_multilingual.py
+tokenizer: ../../src/models/gptbert/tokenizer_multilingual.py
+model_config: ../models/gptbert-multilingual-base.json
+tokenizer_vocab_size: 32768
+name_template: "en-hi-gptbert-seed{SEED}"
+seeds: [1, 2]
+n_gpus: 4
+hf_checkpoints_repo: pulipakav-1/en-hi-gptbert-checkpoints
+hf_output_repo_seed1: pulipakav-1/en-hi-gptbert-seed1

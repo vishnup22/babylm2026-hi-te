@@ -1,0 +1,10 @@
+architecture: gpt2
+variant: bilingual
+languages: [english, hindi]
+datasets: [BabyLM-2026-Strict, translated-babylm-hindi]
+dataset_hf_repo: pulipakav-1/translated-babylm-hindi
+seeds: [1, 2]
+builder: ../../src/models/gpt2/build_multilingual_dataset.py
+model_config: ../models/gpt2-architecture.json
+training_config: ../models/gpt2-training.yaml
+hf_output_repo: pulipakav-1/gpt2-hin-eng_babylm2026

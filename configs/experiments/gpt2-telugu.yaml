@@ -1,0 +1,9 @@
+architecture: gpt2
+variant: monolingual
+language: telugu
+dataset: translated-babylm-telugu
+dataset_hf_repo: pulipakav-1/translated-babylm-telugu
+seeds: [1, 2]
+model_config: ../models/gpt2-architecture.json
+training_config: ../models/gpt2-training.yaml
+hf_output_repo: pulipakav-1/gpt2-telugu-babylm2026

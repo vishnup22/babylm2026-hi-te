@@ -1,0 +1,16 @@
+# HF datasets
+
+training:
+  english_mono: BabyLM-2026-Strict  # cleaned strict-track
+  hindi_translated: pulipakav-1/translated-babylm-hindi
+  telugu_translated: pulipakav-1/translated-babylm-telugu
+  english_translated_full: pulipakav-1/translated-babylm-english  # full test
+  native_indic: pulipakav-1/hi-te  # native CC-100
+
+evaluation:
+  blimp_english: BabyLM-community/BabyLM-BLIMP-Filtered
+  test_english: BabyLM-community/BabyLM-Test
+  mblimp: jumelet/multiblimp  # hin only
+  sib200: Davlan/sib200  # eng/hin/tel
+  mubench: aialt/MuBench  # en/hi/te
+  opensubtitles_os_data: Helsinki-NLP/opus-100  # OS-data perplexity

@@ -1,0 +1,14 @@
+architecture: gptbert
+trainer: accelerate  # shared trainer
+variant: monolingual
+language: english
+dataset: BabyLM-2026-Strict  # local path
+model_config: ../models/gptbert-mono-base.json
+tokenizer_vocab_size: 16384
+name_template: "english-gptbert-base-seed{SEED}"
+seeds: [1, 2]
+n_gpus: 3
+hybrid_denominator: 3
+hybrid_numerator: 2
+hf_output_repo: pulipakav-1/english-gptbert_babylm2026
+hf_output_repo_seed1: pulipakav-1/english-gptbert-base-seed1
